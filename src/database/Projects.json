@@ -124,8 +124,8 @@
     "date": "October 2024 - December 2024",
     "shortDescription": "A recreation of the educational platform, Canvas.",
     "description": "Kanbas is a recreation of the educational platform, Canvas. It supports course customizations, including the CRUD operations on courses, assignments, modules, and quizzes.",
-    "linkName": "View",
-    "link": "https://kanbas-mern.netlify.app",
+    "linkName": "GitHub",
+    "link": "https://github.com/Bartavius/kanbas",
     "thumbnail": "/projects/kanbas.png",
     "tags": [
       "Full Stack",
